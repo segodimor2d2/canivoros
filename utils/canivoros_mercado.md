@@ -42,6 +42,7 @@ Levantamiento de preguntas que queremos responder:
 
 ---
 
+![texto alternativo](https://i0.wp.com/jorgesantos.co/wp-content/uploads/2021/09/como-hacer-un-benchmark-paso-a-paso.png)
 ![texto alternativo](https://i0.wp.com/jorgesantos.co/wp-content/uploads/2021/09/tabla-de-benchmark-llena-.png)
 
 ## Benchmarking competitivo
