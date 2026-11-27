@@ -207,7 +207,50 @@ En resumen: para tu benchmarking, la trazabilidad es la **infraestructura de dat
 ---
 $$$$
 
+
+En `json/ventas_07_10.csv` se registraron **8.213 kg vendidos**. Este es el desglose por producto y mes de 2026, con todas las cantidades en **kg**.
+
+| Producto | Julio | Agosto | Septiembre | Octubre | Noviembre* | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| Hamburguesas Cerdo (HCER) | 1.067,5 | 941 | 1.221 | 1.887 | 524 | 5.640,5 |
+| Hamburguesas Pollo (HPOL) | 0 | 0 | 150 | 584,5 | 228 | 962,5 |
+| Chorizos Salmón y Pollo (CSYP) | 139 | 152 | 54 | 245 | 62,5 | 652,5 |
+| Núcleo Pollo (NPOL) | 350 | 50 | 250 | 0 | 0 | 650 |
+| Núcleo Cerdo (NCER) | 0 | 50 | 100 | 0 | 0 | 150 |
+| Núcleo Salmón (NSAL) | 100 | 0 | 25 | 0 | 0 | 125 |
+| Orejas Cerdo (OCER) | 0 | 0 | 12,5 | 0 | 10 | 22,5 |
+| Hamburguesas Ternera (HTER) | 0 | 0 | 0 | 10 | 0 | 10 |
+| **Total mensual** | **1.656,5** | **1.193** | **1.812,5** | **2.726,5** | **824,5** | **8.213** |
+
+\* Noviembre incluye registros hasta el **9 de noviembre**. Para calcular los kilos, multipliqué las unidades vendidas por el peso de cada presentación según `json/tabla_precios.json`.
+
+---
+
+### Máximo mensual vendido por producto
+
+Tomé el mes con más kilos vendidos para cada producto en `json/ventas_07_10.csv`.
+
+| Referencia | Producto | Mes de mayor venta | Máximo vendido |
+|---|---|---|---:|
+| HCER | Hamburguesas Cerdo | Octubre | 1.887 kg |
+| HPOL | Hamburguesas Pollo | Octubre | 584,5 kg |
+| NPOL | Núcleo Pollo | Julio | 350 kg |
+| CSYP | Chorizos Salmón y Pollo | Octubre | 245 kg |
+| NCER | Núcleo Cerdo | Septiembre | 100 kg |
+| NSAL | Núcleo Salmón | Julio | 100 kg |
+| OCER | Orejas Cerdo | Septiembre | 12,5 kg |
+| HTER | Hamburguesas Ternera | Octubre | 10 kg |
+
+El archivo incluye ventas hasta el **9 de noviembre de 2026**. Ningún producto alcanzó su máximo en ese mes parcial.
+
+
+---
+$$$$
+
 ```bash
 cd /home/segodimo/10php/canivorosgit/ | term
 
 ```
+
+---
+$$$$
